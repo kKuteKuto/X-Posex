@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-17T04:45:33",
-  "description": "## [1.0.1](https://github.com/kKuteKuto/X-Posex/compare/v1.0.0...v1.0.1) (2026-12-17)\n\n### 🐛 Bug Fixes\n\n* Simplify GraphqlApiConstructorFingerprint strings ([6fc122d](https://github.com/kKuteKuto/X-Posex/commit/6fc122d75f996de30f2dfa985ded79fc71d3a49e))",
-  "download_url": "https://github.com/kKuteKuto/X-Posex/releases/download/v1.0.1/patches-1.0.1.mpp",
+  "created_at": "2026-12-17T06:06:21",
+  "description": "## [1.0.2](https://github.com/kKuteKuto/X-Posex/compare/v1.0.1...v1.0.2) (2026-12-17)\n\n### 🐛 Bug Fixes\n\n* emptyExplorerpage ([66623ae](https://github.com/kKuteKuto/X-Posex/commit/66623ae963115b048c71b2088f4e90df1779afe2))",
+  "download_url": "https://github.com/kKuteKuto/X-Posex/releases/download/v1.0.2/patches-1.0.2.mpp",
   "signature_download_url": "",
-  "version": "1.0.1"
+  "version": "1.0.2"
 }

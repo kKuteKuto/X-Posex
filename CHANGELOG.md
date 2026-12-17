@@ -1,3 +1,9 @@
+## [1.0.2](https://github.com/kKuteKuto/X-Posex/compare/v1.0.1...v1.0.2) (2026-12-17)
+
+### 🐛 Bug Fixes
+
+* emptyExplorerpage ([66623ae](https://github.com/kKuteKuto/X-Posex/commit/66623ae963115b048c71b2088f4e90df1779afe2))
+
 ## [1.0.1](https://github.com/kKuteKuto/X-Posex/compare/v1.0.0...v1.0.1) (2026-12-17)
 
 ### 🐛 Bug Fixes
