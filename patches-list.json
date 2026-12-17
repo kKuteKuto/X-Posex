@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.2.0",
+  "version": "1.0.0",
   "patches": [
     {
       "name": "Account location badges",
@@ -18,7 +18,34 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "12.19.1-release.0",
+              "version": "12.7.1-release.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Empty explore page",
+      "description": "Explore page shows only the search bar (no trends, no Posts For You)",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "Twitter",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.7.1-release.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -45,7 +72,7 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "12.43.0-prod.01",
+              "version": "12.99.0-release.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 29,
