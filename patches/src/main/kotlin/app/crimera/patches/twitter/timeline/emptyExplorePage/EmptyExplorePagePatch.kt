@@ -25,7 +25,7 @@ val emptyExplorePagePatch =
 
         execute {
             val method = FragmentPerformViewCreatedFingerprint.matchSingle().method
-            val returnIndex = method.instructions.indexOfLast { it.opcode == Opcode.RETURN_VOID }
+            val returnIndex = method.implementation!!.instructions.indexOfLast { it.opcode == Opcode.RETURN_VOID }
 
             method.addInstructions(
                 returnIndex,
