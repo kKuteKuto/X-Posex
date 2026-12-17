@@ -31,7 +31,7 @@ val emptyExplorePagePatch =
                 returnIndex,
                 """
                 iget-object v0, p0, Landroidx/fragment/app/Fragment;->mView:Landroid/view/View;
-                invoke-static { p0, v0 }, Lapp/morphe/extension/twitter/patches/ExplorePage;->onViewCreated(Ljava/lang/Object;Landroid/view/View;)V
+                invoke-static { p0, v0 }, Lapp/xposed/extension/ExplorePage;->onViewCreated(Ljava/lang/Object;Landroid/view/View;)V
                 """.trimIndent(),
             )
         }
