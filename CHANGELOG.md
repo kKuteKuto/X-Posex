@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/kKuteKuto/X-Posex/compare/v1.0.0...v1.0.1) (2026-12-17)
+
+### 🐛 Bug Fixes
+
+* Simplify GraphqlApiConstructorFingerprint strings ([6fc122d](https://github.com/kKuteKuto/X-Posex/commit/6fc122d75f996de30f2dfa985ded79fc71d3a49e))
+
 ## 1.0.0 (2026-12-17)
 
 ### 🐛 Bug Fixes
