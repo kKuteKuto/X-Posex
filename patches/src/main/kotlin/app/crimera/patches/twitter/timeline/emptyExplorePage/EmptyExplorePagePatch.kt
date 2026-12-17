@@ -6,7 +6,6 @@ import app.morphe.patcher.patch.bytecodePatch
 import app.morphe.patcher.util.matchSingle
 import app.xposed.patches.twitter.Constants.COMPATIBILITY_X
 import app.xposed.patches.twitter.Constants.EXTENSION_PATH
-import app.xposed.patches.twitter.util.instructionList
 import com.android.tools.smali.dexlib2.Opcode
 
 private object FragmentPerformViewCreatedFingerprint : Fingerprint(
@@ -26,7 +25,7 @@ val emptyExplorePagePatch =
 
         execute {
             val method = FragmentPerformViewCreatedFingerprint.matchSingle().method
-            val returnIndex = method.instructionList.indexOfLast { it.opcode == Opcode.RETURN_VOID }
+            val returnIndex = method.instructions.indexOfLast { it.opcode == Opcode.RETURN_VOID }
 
             method.addInstructions(
                 returnIndex,
