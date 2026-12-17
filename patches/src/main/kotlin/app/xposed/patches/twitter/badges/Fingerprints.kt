@@ -31,7 +31,7 @@ internal object AboutProfileRepositoryFingerprint : Fingerprint(
 /** GraphqlApiImpl constructor; the instance is the app's authenticated GraphQL client. */
 internal object GraphqlApiConstructorFingerprint : Fingerprint(
     name = "<init>",
-    strings = listOf("apolloService", "transactionEnforcer", "accountSuspensionHandler"),
+    strings = listOf("apolloService"),
 )
 
 internal object UsernameBadgeClassExtensionFingerprint : Fingerprint(
